@@ -1,3 +1,6 @@
+Asennus ohjeet: https://computingforgeeks.com/install-docker-docker-compose-on-linux-mint/?utm_content=cmp-true
+
+
 sudo apt update
 sudo apt -y install apt-transport-https ca-certificates curl software-properties-common
 sudo apt -y remove docker docker-engine docker.io containerd runc
